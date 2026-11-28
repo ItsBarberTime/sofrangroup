@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96">
+<rect x="4" y="4" width="88" height="88" rx="6" fill="#0B1B33"/>
+<path d="M24 40 48 21l24 19" fill="none" stroke="#C8A464" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M31 43h34v8H39v6h26v22H31v-8h26v-6H31z" fill="#C8A464"/>
+<text x="114" y="56" font-family="'Playfair Display',Georgia,serif" font-size="40" font-weight="600" letter-spacing="6" fill="#0B1B33">SOFRAN</text>
+<rect x="116" y="68" width="34" height="2" fill="#C8A464"/>
+<text x="160" y="75" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="7" fill="#5B6577">GROUP</text>
+</svg>
