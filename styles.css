@@ -1,0 +1,16 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1B2426;background:#F6F4EF;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:#B08A45}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0}
+p{margin:0}
+input:focus,select:focus,textarea:focus{outline:2px solid #C9A55E;outline-offset:1px}
+
+/* Phones */
+@media (max-width:640px){
+  h1{font-size:42px !important}
+  h2{font-size:32px !important}
+  section > div{padding-top:64px !important;padding-bottom:64px !important}
+  nav{gap:8px 18px !important;font-size:14px !important}
+}
